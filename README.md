@@ -17,7 +17,25 @@ I build the systems behind outbound and RevOps: account scoring, cadence trackin
 - **Events over polling.** I replace paid polling with signed webhooks and small local scripts that cost **USD 0** to run.
 
 **Hiring a GTM Engineer?** Start with [Shipped Systems](#what-ive-shipped) and [Featured Repositories](#featured-public-repositories).
-**Need a Make/Zapier/AI workflow built?** Go to [Automations I Build](#automations-i-build) and [Work With Me](#open-to).
+**Need a Make/Zapier/AI workflow built?** Go to [Make.com Ready-to-Import Templates](#makecom-ready-to-import-templates), [Automations I Build](#automations-i-build) and [Work With Me](#open-to).
+
+---
+
+## Make.com Ready-to-Import Templates
+
+**Three sanitized Make.com blueprints you can inspect and import directly into your own account.** They contain no client data or credentials.
+
+| Template | What it solves | View on GitHub | Raw JSON | Setup Guide |
+|---|---|---|---|---|
+| **Two-Way Task & Notion Sync** | Updates Notion from task events only when a field actually changes, preventing sync loops and removing manual copy-paste. | [View blueprint](https://github.com/marlonlopezvega/make-zapier-gtm-playbooks/blob/main/blueprints/01-two-way-task-notion-sync.blueprint.json) | **[Download JSON](https://raw.githubusercontent.com/marlonlopezvega/make-zapier-gtm-playbooks/main/blueprints/01-two-way-task-notion-sync.blueprint.json)** | [`RUN-WITH-CLAUDE-OR-CODEX.md`](https://github.com/marlonlopezvega/make-zapier-gtm-playbooks/blob/main/RUN-WITH-CLAUDE-OR-CODEX.md) |
+| **Inbound Email Noise Filter** | Drops newsletters, bounces, out-of-office replies, and self-loops, then forwards relevant emails to a webhook. | [View blueprint](https://github.com/marlonlopezvega/make-zapier-gtm-playbooks/blob/main/blueprints/02-inbound-email-filter-webhook.blueprint.json) | **[Download JSON](https://raw.githubusercontent.com/marlonlopezvega/make-zapier-gtm-playbooks/main/blueprints/02-inbound-email-filter-webhook.blueprint.json)** | [`RUN-WITH-CLAUDE-OR-CODEX.md`](https://github.com/marlonlopezvega/make-zapier-gtm-playbooks/blob/main/RUN-WITH-CLAUDE-OR-CODEX.md) |
+| **Signal-Scored Outbound Router** | Routes fresh Tier A signals to an approval queue for AI drafts and Tier B leads to weekly nurture, while excluding Tier C and Do-Not-Contact records. | [View blueprint](https://github.com/marlonlopezvega/make-zapier-gtm-playbooks/blob/main/blueprints/03-signal-scored-outbound-router.blueprint.json) | **[Download JSON](https://raw.githubusercontent.com/marlonlopezvega/make-zapier-gtm-playbooks/main/blueprints/03-signal-scored-outbound-router.blueprint.json)** | [`RUN-WITH-CLAUDE-OR-CODEX.md`](https://github.com/marlonlopezvega/make-zapier-gtm-playbooks/blob/main/RUN-WITH-CLAUDE-OR-CODEX.md) |
+
+### Import into Make in 30 Seconds
+
+1. Click **Download JSON** for a template and save the raw file with its original `.json` name (Ctrl+S / Cmd+S).
+2. In Make, go to **Scenarios -> Create a new scenario**, then open **More (...) -> Import Blueprint** and select the saved file.
+3. Connect your own accounts, replace every `{{PLACEHOLDER}}` value, and run once with sample data before enabling the scenario.
 
 ---
 
