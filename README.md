@@ -4,7 +4,15 @@
 
 I build outbound and RevOps systems that run on signals, keep a human approval step, and cost close to USD 0 to operate.
 
-**Stack:** Make · Zapier · Clay · Python · Apps Script · Chrome MV3 · Claude Code · Codex · Grok Bot
+**Stack:** Make · Zapier · Clay · Python · Apps Script · Chrome MV3 · Claude Code · Codex · Multi-agent orchestration
+
+---
+
+## Architecture
+
+![GTM Engineering and Outbound AI multi-agent architecture](architecture/gtm-multi-agent-architecture.png)
+
+Editable source: [gtm-multi-agent-architecture.excalidraw](architecture/gtm-multi-agent-architecture.excalidraw) (open in [Excalidraw](https://excalidraw.com)) · [SVG](architecture/gtm-multi-agent-architecture.svg)
 
 ---
 
@@ -33,9 +41,9 @@ A deeper architecture walkthrough is available on request, link only.
 
 ---
 
-## 2. Multi-Agent Automation & Orchestration with Grok Bot
+## 2. Multi-Agent Automation & Orchestration
 
-Coordinates several AI agents on Grok Bot: a local task runtime wakes the right agent, event webhooks replace paid polling, a read-only browser bridge reports what happens on screen, and supervisors restart anything that stops.
+Coordinates several AI agents: a local task runtime wakes the right agent, event webhooks replace paid polling, a read-only browser bridge reports what happens on screen, and supervisors restart anything that stops.
 
 | Building block | What it does | Repo |
 |---|---|---|

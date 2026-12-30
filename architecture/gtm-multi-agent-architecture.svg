@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1740" viewBox="0 0 2400 1740">
+<defs>
+<marker id="ah_334155" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="ah_1d4ed8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker>
+<marker id="ah_6d28d9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6d28d9"/></marker>
+<marker id="ah_b45309" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b45309"/></marker>
+<marker id="ah_047857" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#047857"/></marker>
+<marker id="ah_0f766e" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f766e"/></marker>
+<marker id="ah_be123c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#be123c"/></marker>
+</defs>
+<rect width="2400" height="1740" fill="#f8fafc"/>
+<rect x="40" y="30" width="2320" height="104" rx="16" ry="16" fill="#0b1f3a" stroke="#0b1f3a" stroke-width="2"/>
+<text x="72.0" y="83.2" font-family="IBM Plex Sans, sans-serif" font-size="38" font-weight="600" fill="#f8fafc">GTM Engineering &amp; Outbound AI Architecture</text>
+<text x="72.0" y="117.6" font-family="IBM Plex Sans, sans-serif" font-size="20" font-weight="400" fill="#cbd5e1">Multi-agent social selling on LinkedIn: signals in, AI drafts, human approval, isolated multi-account execution, system of record</text>
+<rect x="40" y="168" width="520" height="1162" rx="18" ry="18" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="10 8"/>
+<rect x="58" y="184" width="40" height="40" rx="10" ry="10" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2"/>
+<text x="78.0" y="209.6" font-family="IBM Plex Sans, sans-serif" font-size="22" font-weight="600" fill="#ffffff" text-anchor="middle">1</text>
+<text x="110.0" y="211.6" font-family="IBM Plex Sans, sans-serif" font-size="22" font-weight="600" fill="#1d4ed8">Signal &amp; Enrichment Layer</text>
+<rect x="640" y="168" width="520" height="1162" rx="18" ry="18" fill="#f5f3ff" stroke="#6d28d9" stroke-width="2" stroke-dasharray="10 8"/>
+<rect x="658" y="184" width="40" height="40" rx="10" ry="10" fill="#6d28d9" stroke="#6d28d9" stroke-width="2"/>
+<text x="678.0" y="209.6" font-family="IBM Plex Sans, sans-serif" font-size="22" font-weight="600" fill="#ffffff" text-anchor="middle">2</text>
+<text x="710.0" y="211.6" font-family="IBM Plex Sans, sans-serif" font-size="22" font-weight="600" fill="#6d28d9">Multi-Agent Orchestration &amp; Skills</text>
+<rect x="1240" y="168" width="520" height="1162" rx="18" ry="18" fill="#fffbeb" stroke="#b45309" stroke-width="2" stroke-dasharray="10 8"/>
+<rect x="1258" y="184" width="40" height="40" rx="10" ry="10" fill="#b45309" stroke="#b45309" stroke-width="2"/>
+<text x="1278.0" y="209.6" font-family="IBM Plex Sans, sans-serif" font-size="22" font-weight="600" fill="#ffffff" text-anchor="middle">3</text>
+<text x="1310.0" y="211.6" font-family="IBM Plex Sans, sans-serif" font-size="22" font-weight="600" fill="#b45309">Multi-Account Execution &amp; Guardrails</text>
+<rect x="1840" y="168" width="520" height="1162" rx="18" ry="18" fill="#ecfdf5" stroke="#047857" stroke-width="2" stroke-dasharray="10 8"/>
+<rect x="1858" y="184" width="40" height="40" rx="10" ry="10" fill="#047857" stroke="#047857" stroke-width="2"/>
+<text x="1878.0" y="209.6" font-family="IBM Plex Sans, sans-serif" font-size="22" font-weight="600" fill="#ffffff" text-anchor="middle">4</text>
+<text x="1910.0" y="211.6" font-family="IBM Plex Sans, sans-serif" font-size="22" font-weight="600" fill="#047857">System of Record &amp; Observability</text>
+<rect x="60" y="246" width="480" height="150" rx="14" ry="14" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="60" y="246" width="8" height="150" rx="4" ry="4" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2"/>
+<text x="84.0" y="280.6" font-family="IBM Plex Sans, sans-serif" font-size="21" font-weight="600" fill="#1d4ed8">Clay Enrichment</text>
+<text x="84.0" y="309.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">Company and contact data,</text>
+<text x="84.0" y="329.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">ICP fit and firmographics</text>
+<rect x="60" y="418" width="480" height="150" rx="14" ry="14" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="60" y="418" width="8" height="150" rx="4" ry="4" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2"/>
+<text x="84.0" y="452.6" font-family="IBM Plex Sans, sans-serif" font-size="21" font-weight="600" fill="#1d4ed8">Apollo Enrichment</text>
+<text x="84.0" y="481.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">Verified emails, titles</text>
+<text x="84.0" y="501.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">and seniority</text>
+<rect x="60" y="590" width="480" height="150" rx="14" ry="14" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="60" y="590" width="8" height="150" rx="4" ry="4" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2"/>
+<text x="84.0" y="624.6" font-family="IBM Plex Sans, sans-serif" font-size="21" font-weight="600" fill="#1d4ed8">ZoomInfo Enrichment</text>
+<text x="84.0" y="653.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">Intent signals and</text>
+<text x="84.0" y="673.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">account intelligence</text>
+<rect x="60" y="762" width="480" height="150" rx="14" ry="14" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="60" y="762" width="8" height="150" rx="4" ry="4" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2"/>
+<text x="84.0" y="796.6" font-family="IBM Plex Sans, sans-serif" font-size="21" font-weight="600" fill="#1d4ed8">Reply Radar</text>
+<text x="84.0" y="825.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">Hourly scan of sender inboxes;</text>
+<text x="84.0" y="845.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">flags every new prospect reply</text>
+<rect x="60" y="934" width="480" height="150" rx="14" ry="14" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="60" y="934" width="8" height="150" rx="4" ry="4" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2"/>
+<text x="84.0" y="968.6" font-family="IBM Plex Sans, sans-serif" font-size="21" font-weight="600" fill="#1d4ed8">Zero-Cost Apps Script Webhooks</text>
+<text x="84.0" y="997.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">Incremental delta events (syncToken),</text>
+<text x="84.0" y="1017.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">signed with HMAC-SHA256, USD 0</text>
+<rect x="60" y="1106" width="480" height="150" rx="14" ry="14" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="60" y="1106" width="8" height="150" rx="4" ry="4" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2"/>
+<text x="84.0" y="1140.6" font-family="IBM Plex Sans, sans-serif" font-size="21" font-weight="600" fill="#1d4ed8">Read-Only DOM Event Bridge</text>
+<text x="84.0" y="1169.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">Chrome MV3 observer sends signed</text>
+<text x="84.0" y="1189.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">events to 127.0.0.1, never clicks</text>
+<rect x="660" y="246" width="480" height="330" rx="14" ry="14" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<rect x="660" y="246" width="8" height="330" rx="4" ry="4" fill="#6d28d9" stroke="#6d28d9" stroke-width="2"/>
+<text x="684.0" y="280.6" font-family="IBM Plex Sans, sans-serif" font-size="21" font-weight="600" fill="#6d28d9">9 Specialized Social Selling Agents</text>
+<text x="684.0" y="309.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">1  Identification and segmentation</text>
+<text x="684.0" y="329.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">2  Invitation review</text>
+<text x="684.0" y="349.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">3  Daily report builder</text>
+<text x="684.0" y="369.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">4  Hiring-signal verifier</text>
+<text x="684.0" y="389.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">5  First messages</text>
+<text x="684.0" y="409.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">6  Pipeline CRM upkeep</text>
+<text x="684.0" y="429.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">7  Follow-ups</text>
+<text x="684.0" y="449.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">8  Reply radar</text>
+<text x="684.0" y="469.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">9  Daily log and close</text>
+<rect x="660" y="598" width="480" height="140" rx="14" ry="14" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<rect x="660" y="598" width="8" height="140" rx="4" ry="4" fill="#6d28d9" stroke="#6d28d9" stroke-width="2"/>
+<text x="684.0" y="632.6" font-family="IBM Plex Sans, sans-serif" font-size="21" font-weight="600" fill="#6d28d9">Claude Code / Codex CLI</text>
+<text x="684.0" y="661.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">Agent runtime that loads skills,</text>
+<text x="684.0" y="681.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">reads context and runs each step</text>
+<rect x="660" y="760" width="480" height="150" rx="14" ry="14" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<rect x="660" y="760" width="8" height="150" rx="4" ry="4" fill="#6d28d9" stroke="#6d28d9" stroke-width="2"/>
+<text x="684.0" y="794.6" font-family="IBM Plex Sans, sans-serif" font-size="21" font-weight="600" fill="#6d28d9">Modular Skills Engine</text>
+<text x="684.0" y="823.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">One skill per step, a router skill</text>
+<text x="684.0" y="843.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">picks the flow. Proprietary playbooks</text>
+<text x="684.0" y="863.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">kept private</text>
+<rect x="660" y="932" width="480" height="150" rx="14" ry="14" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<rect x="660" y="932" width="8" height="150" rx="4" ry="4" fill="#6d28d9" stroke="#6d28d9" stroke-width="2"/>
+<text x="684.0" y="966.6" font-family="IBM Plex Sans, sans-serif" font-size="21" font-weight="600" fill="#6d28d9">Local $0 Python Pre-Filter &amp; Validator</text>
+<text x="684.0" y="995.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">Who is due, stop rules, dedupe and</text>
+<text x="684.0" y="1015.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">draft checks before any AI spend</text>
+<rect x="660" y="1104" width="480" height="140" rx="14" ry="14" fill="#ffffff" stroke="#6d28d9" stroke-width="2"/>
+<rect x="660" y="1104" width="8" height="140" rx="4" ry="4" fill="#6d28d9" stroke="#6d28d9" stroke-width="2"/>
+<text x="684.0" y="1138.6" font-family="IBM Plex Sans, sans-serif" font-size="21" font-weight="600" fill="#6d28d9">Make / Zapier / n8n Connectors</text>
+<text x="684.0" y="1167.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">Scenario automation for syncs,</text>
+<text x="684.0" y="1187.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">filters and routing between tools</text>
+<rect x="1260" y="246" width="480" height="190" rx="14" ry="14" fill="#fff1f2" stroke="#be123c" stroke-width="2"/>
+<rect x="1260" y="246" width="8" height="190" rx="4" ry="4" fill="#be123c" stroke="#be123c" stroke-width="2"/>
+<text x="1284.0" y="280.6" font-family="IBM Plex Sans, sans-serif" font-size="21" font-weight="600" fill="#be123c">Human-in-the-Loop Approval Gate</text>
+<text x="1284.0" y="309.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">Numbered batch of drafts goes to a person.</text>
+<text x="1284.0" y="329.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">Nothing is sent without approval of the</text>
+<text x="1284.0" y="349.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">exact text. Edits go back to drafting.</text>
+<rect x="1260" y="466" width="480" height="250" rx="14" ry="14" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
+<rect x="1260" y="466" width="8" height="250" rx="4" ry="4" fill="#b45309" stroke="#b45309" stroke-width="2"/>
+<text x="1284.0" y="500.6" font-family="IBM Plex Sans, sans-serif" font-size="21" font-weight="600" fill="#b45309">Isolated Browser Profiles per LinkedIn Account</text>
+<text x="1284.0" y="529.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">One Chrome profile and session per</text>
+<text x="1284.0" y="549.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">sender account.</text>
+<text x="1284.0" y="569.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b"></text>
+<text x="1284.0" y="589.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">Each agent targets the right profile;</text>
+<text x="1284.0" y="609.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">sessions never share cookies.</text>
+<rect x="1260" y="746" width="480" height="220" rx="14" ry="14" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
+<rect x="1260" y="746" width="8" height="220" rx="4" ry="4" fill="#b45309" stroke="#b45309" stroke-width="2"/>
+<text x="1284.0" y="780.6" font-family="IBM Plex Sans, sans-serif" font-size="21" font-weight="600" fill="#b45309">Strict Tenant Isolation</text>
+<text x="1284.0" y="809.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">Separate accounts, data and storage</text>
+<text x="1284.0" y="829.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">per client or business unit.</text>
+<text x="1284.0" y="849.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b"></text>
+<text x="1284.0" y="869.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">No cross-account data, no shared</text>
+<text x="1284.0" y="889.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">credentials.</text>
+<rect x="1260" y="996" width="480" height="220" rx="14" ry="14" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
+<rect x="1260" y="996" width="8" height="220" rx="4" ry="4" fill="#b45309" stroke="#b45309" stroke-width="2"/>
+<text x="1284.0" y="1030.6" font-family="IBM Plex Sans, sans-serif" font-size="21" font-weight="600" fill="#b45309">Self-Healing Process &amp; Session Supervisors</text>
+<text x="1284.0" y="1059.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">Heartbeat checks, flock locks and</text>
+<text x="1284.0" y="1079.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">auto-relaunch of stopped processes</text>
+<text x="1284.0" y="1099.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">and browser sessions.</text>
+<rect x="1860" y="246" width="480" height="250" rx="14" ry="14" fill="#ffffff" stroke="#047857" stroke-width="2"/>
+<rect x="1860" y="246" width="8" height="250" rx="4" ry="4" fill="#047857" stroke="#047857" stroke-width="2"/>
+<text x="1884.0" y="280.6" font-family="IBM Plex Sans, sans-serif" font-size="21" font-weight="600" fill="#047857">CRM / Ledger Sync (Apps Script)</text>
+<text x="1884.0" y="309.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">Every send, acceptance and reply is</text>
+<text x="1884.0" y="329.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">written to the ledger by column header.</text>
+<text x="1884.0" y="349.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b"></text>
+<text x="1884.0" y="369.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">Menus and triggers keep the sheet</text>
+<text x="1884.0" y="389.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">in sync with daily reports.</text>
+<rect x="1860" y="526" width="480" height="250" rx="14" ry="14" fill="#ffffff" stroke="#047857" stroke-width="2"/>
+<rect x="1860" y="526" width="8" height="250" rx="4" ry="4" fill="#047857" stroke="#047857" stroke-width="2"/>
+<text x="1884.0" y="560.6" font-family="IBM Plex Sans, sans-serif" font-size="21" font-weight="600" fill="#047857">Audit Trail &amp; Conversion Telemetry</text>
+<text x="1884.0" y="589.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">Run logs per agent, approval history</text>
+<text x="1884.0" y="609.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">and send status.</text>
+<text x="1884.0" y="629.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b"></text>
+<text x="1884.0" y="649.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">Invitations, acceptances, replies and</text>
+<text x="1884.0" y="669.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">meetings tracked as KPIs.</text>
+<rect x="1860" y="806" width="480" height="230" rx="14" ry="14" fill="#ffffff" stroke="#047857" stroke-width="2"/>
+<rect x="1860" y="806" width="8" height="230" rx="4" ry="4" fill="#047857" stroke="#047857" stroke-width="2"/>
+<text x="1884.0" y="840.6" font-family="IBM Plex Sans, sans-serif" font-size="21" font-weight="600" fill="#047857">Outcomes</text>
+<text x="1884.0" y="869.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">Qualified replies and booked meetings</text>
+<text x="1884.0" y="889.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">hand back to the sales owner.</text>
+<text x="1884.0" y="909.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b"></text>
+<text x="1884.0" y="929.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">Quality checks feed the next touch</text>
+<text x="1884.0" y="949.9" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="400" fill="#1e293b">in the follow-up cadence.</text>
+<path d="M566.0,341.0 L634.0,341.0" fill="none" stroke="#334155" stroke-width="4" stroke-linejoin="round" marker-end="url(#ah_334155)"/>
+<text x="600.0" y="326.7" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="600" fill="#334155" text-anchor="middle">signals</text>
+<path d="M1166.0,341.0 L1234.0,341.0" fill="none" stroke="#334155" stroke-width="4" stroke-linejoin="round" marker-end="url(#ah_334155)"/>
+<text x="1200.0" y="306.7" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="600" fill="#334155" text-anchor="middle">approved</text>
+<text x="1200.0" y="326.7" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="600" fill="#334155" text-anchor="middle">batch</text>
+<path d="M1766.0,371.0 L1834.0,371.0" fill="none" stroke="#334155" stroke-width="4" stroke-linejoin="round" marker-end="url(#ah_334155)"/>
+<text x="1800.0" y="336.7" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="600" fill="#334155" text-anchor="middle">logged</text>
+<text x="1800.0" y="356.7" font-family="IBM Plex Sans, sans-serif" font-size="16" font-weight="600" fill="#334155" text-anchor="middle">results</text>
+<path d="M2100.0,1042.0 L2100.0,1400.0 L900.0,1400.0 L900.0,1250.0" fill="none" stroke="#0f766e" stroke-width="3" stroke-linejoin="round" stroke-dasharray="9 7" marker-end="url(#ah_0f766e)"/>
+<text x="960.0" y="1384.7" font-family="IBM Plex Sans, sans-serif" font-size="17" font-weight="600" fill="#0f766e">feedback: replies and outcomes schedule the next touch</text>
+<rect x="40" y="1448" width="2320" height="196" rx="16" ry="16" fill="#0b1f3a" stroke="#0b1f3a" stroke-width="2"/>
+<text x="72.0" y="1485.6" font-family="IBM Plex Sans, sans-serif" font-size="22" font-weight="600" fill="#f8fafc">Results in production (anonymized)</text>
+<text x="72.0" y="1522.6" font-family="IBM Plex Sans, sans-serif" font-size="21" font-weight="400" fill="#e2e8f0">26,615 prospects  ·  9 US metro markets  ·  6+ isolated LinkedIn sender accounts</text>
+<text x="72.0" y="1556.6" font-family="IBM Plex Sans, sans-serif" font-size="21" font-weight="400" fill="#e2e8f0">7,451 invites sent  ·  993 accepted (35.7% peak)  ·  1,460+ multi-tier messages  ·  4,500+ 21-day auto-withdrawals</text>
+<text x="72.0" y="1590.6" font-family="IBM Plex Sans, sans-serif" font-size="21" font-weight="400" fill="#e2e8f0">~97% LLM cost/noise reduction at $0 via local Python pre-filter (774 -&gt; 23) + automated quality linter + CSV-vs-CRM dedup</text>
+<text x="72.0" y="1624.6" font-family="IBM Plex Sans, sans-serif" font-size="21" font-weight="400" fill="#e2e8f0">+ HMAC-SHA256 Apps Script webhooks + human-in-the-loop QA gates</text>
+<text x="40.0" y="1688.7" font-family="IBM Plex Sans, sans-serif" font-size="17" font-weight="400" fill="#475569">Read-only observation  |  Human approval before every outbound message  |  Local scripts at USD 0  |  Anonymized reference architecture</text>
+</svg>
